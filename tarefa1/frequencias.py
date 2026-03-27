@@ -35,11 +35,9 @@ if __name__ == "__main__":
 
     total_es = resultado_estatisticas.get(('e', 's'), 0)
     
-    print("\n" + "="*30)
-    print(f"  VALIDAÇÃO: par ('e', 's') = {total_es}")
+    print(f"VALIDAÇÃO: par ('e', 's') = {total_es}")
     
     assert total_es == 9, f"ERRO: esperado 9, obtido {total_es}"
     
     print("  O par ('e', 's') retornou 9!")
     print("  Calculado: 6x de 'newest' + 3x de 'widest'")
-    print("="*30)
